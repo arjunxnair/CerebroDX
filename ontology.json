@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "customer",
+      "entity": "customer",
+      "type": "customer"
+    },
+    {
+      "id": "location",
+      "entity": "location",
+      "type": "location"
+    },
+    {
+      "id": "churned_customer",
+      "entity": "churned_customer",
+      "type": "churned_customer"
+    },
+    {
+      "id": "service",
+      "entity": "service",
+      "type": "service"
+    }
+  ],
+  "edges": [
+    {
+      "source": "customer",
+      "target": "service",
+      "relationship": "has a"
+    },
+    {
+      "source": "customer",
+      "target": "location",
+      "relationship": "lives/works at"
+    },
+    {
+      "source": "customer",
+      "target": "churned_customer",
+      "relationship": "because of bad experience"
+    }
+  ]
+}
